@@ -1,8 +1,6 @@
 # === BASE START ===
-# 6 - no_jp
-DOMAIN-KEYWORD,18comic
-DOMAIN-KEYWORD,jmcomic
-DOMAIN-KEYWORD,hanime
+# 4 - no_jp
+DOMAIN-SUFFIX,hanime1.me
 DOMAIN-SUFFIX,8se.me
 DOMAIN-SUFFIX,xchina.io
 DOMAIN-SUFFIX,xchina.co
