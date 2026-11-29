@@ -38,7 +38,7 @@ sub-rules:
   PROXYblockQUIC:
     - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
     - RULE-SET,jp,DLsite
-    - RULE-SET,no_jp,18comic
+    - RULE-SET,no,18comic
     - MATCH,PROXY
 
 rule-providers:
@@ -50,4 +50,4 @@ rule-providers:
   I: {type: http, behavior: ipcidr, format: yaml, url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/refs/heads/release/cncidr.txt", path: ./rule/imlesbian/I.yaml, <<: [*update]}
   #
   jp: {type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/eepsjo/0/refs/heads/release/jp.txt", path: ./rule/imgay/jp.txt, <<: [*update]}
-  no_jp: {type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/eepsjo/0/refs/heads/release/no_jp.txt", path: ./rule/imgay/no_jp.txt, <<: [*update]}
+  no: {type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/eepsjo/0/refs/heads/release/no.txt", path: ./rule/imgay/no.txt, <<: [*update]}

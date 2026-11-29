@@ -33,7 +33,7 @@ SOURCES_MAP = {
     "jp": [
         #
     ],
-    "no_jp": [
+    "no": [
         {"name": "JM @ MetaCubeX/meta-rules-dat", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/18comic.list"},
     ],
     # "ai": [
