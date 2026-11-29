@@ -36,10 +36,10 @@ SOURCES_MAP = {
     "no_jp": [
         {"name": "JM @ MetaCubeX/meta-rules-dat", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/18comic.list"},
     ],
-    "ai": [
-        {"name": "GEMINI @ MetaCubeX/meta-rules-dat", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google-gemini.list"},
-        {"name": "OPENAI @ MetaCubeX/meta-rules-dat", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/openai.list"},
-    ],
+    # "ai": [
+    #     {"name": "GEMINI @ MetaCubeX/meta-rules-dat", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google-gemini.list"},
+    #     {"name": "OPENAI @ MetaCubeX/meta-rules-dat", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/openai.list"},
+    # ],
 }
 
 def extract_count_from_base(text):

@@ -11,7 +11,7 @@
 ```yaml
 # mihomo v1.19.34+
 .:
-  upts: &upts {interval: 28800}
+  upts: &upts {interval: 28799}
   update: &update {proxy: GLOBAL, <<: [*upts]}
 
 proxy-groups:
@@ -20,7 +20,6 @@ proxy-groups:
   #
   - {name: DLsite, proxies: [NAH], <<: [*fallback], hidden: true}
   - {name: 18comic, proxies: [NAH], <<: [*fallback], hidden: true}
-  - {name: Gemini, proxies: [NAH], <<: [*fallback], hidden: true}
 
 proxies:
   - {name: TS, type: tailscale, auth-key: xxxxNAHHHHHHHHHHHHHH}
@@ -40,7 +39,6 @@ sub-rules:
     - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
     - RULE-SET,jp,DLsite
     - RULE-SET,no_jp,18comic
-    - RULE-SET,ai,Gemini
     - MATCH,PROXY
 
 rule-providers:
@@ -53,4 +51,3 @@ rule-providers:
   #
   jp: {type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/eepsjo/0/refs/heads/release/jp.txt", path: ./rule/imgay/jp.txt, <<: [*update]}
   no_jp: {type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/eepsjo/0/refs/heads/release/no_jp.txt", path: ./rule/imgay/no_jp.txt, <<: [*update]}
-  ai: {type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/eepsjo/0/refs/heads/release/ai.txt", path: ./rule/imgay/ai.txt, <<: [*update]}
