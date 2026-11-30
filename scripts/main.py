@@ -28,7 +28,8 @@ SOURCES_MAP = {
         {"name": "stun @", "url": "https://raw.githubusercontent.com/eepsjo/0/refs/heads/0/oth/r/stun"},
         {"name": "wo @", "url": "https://raw.githubusercontent.com/eepsjo/0/refs/heads/0/oth/r/wo"},
         {"name": "PCDN @ privacy-protection-tools/anti-AD", "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/refs/heads/master/discretion/pcdn.txt"},
-        {"name": "DNS @ privacy-protection-tools/anti-AD", "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/refs/heads/master/discretion/dns.txt"},
+        {"name": "DNS @ privacy-protection-tools/anti-AD", "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/refs/heads/master/discretion/dns.txt"}, 
+        {"name": "ANTI-IP-ATTRIBUTION @ SunsetMkt/anti-ip-attribution", "url": "https://raw.githubusercontent.com/SunsetMkt/anti-ip-attribution/refs/heads/main/generated/rule-set-reject.list"},
     ],
     "jp": [
         #
