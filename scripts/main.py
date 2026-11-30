@@ -22,11 +22,10 @@ SOURCES_MAP = {
     ],
     "r": [
         {"name": "ad @", "url": "https://raw.githubusercontent.com/eepsjo/0/refs/heads/0/oth/r/ad"},
+        {"name": "bigbrother @", "url": "https://raw.githubusercontent.com/eepsjo/0/refs/heads/0/oth/r/bigbrother"},
         {"name": "fuck @", "url": "https://raw.githubusercontent.com/eepsjo/0/refs/heads/0/oth/r/fuck"},
         {"name": "gdid @", "url": "https://raw.githubusercontent.com/eepsjo/0/refs/heads/0/oth/r/gdid"},
-        {"name": "pcdn @", "url": "https://raw.githubusercontent.com/eepsjo/0/refs/heads/0/oth/r/pcdn"},
         {"name": "stun @", "url": "https://raw.githubusercontent.com/eepsjo/0/refs/heads/0/oth/r/stun"},
-        {"name": "wo @", "url": "https://raw.githubusercontent.com/eepsjo/0/refs/heads/0/oth/r/wo"},
         {"name": "PCDN @ privacy-protection-tools/anti-AD", "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/refs/heads/master/discretion/pcdn.txt"},
         {"name": "DNS @ privacy-protection-tools/anti-AD", "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/refs/heads/master/discretion/dns.txt"},
     ],
