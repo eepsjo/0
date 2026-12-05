@@ -1,4 +1,4 @@
-# 21 - ad @
+# 26 - ad @
 # > anti-ad
 # Learn more here: https://github.com/privacy-protection-tools/anti-AD/blob/master/discretion/README.md
 DOMAIN-SUFFIX,mmstat.com
@@ -10,6 +10,10 @@ DOMAIN-SUFFIX,app.getsentry.com
 DOMAIN-SUFFIX,metrics.icloud.com
 DOMAIN-SUFFIX,browser.sentry-cdn.com
 DOMAIN-SUFFIX,appmetrica.yandex.ru
+DOMAIN-SUFFIX,ads.tiktok.com
+DOMAIN-SUFFIX,ads-sg.tiktok.com
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN-SUFFIX,adtech.yahooinc.com
 # > ipcheck.ing
 # Learn more here: https://docs.ipcheck.ing/knowledge-base/lookup-privacy/ad-and-tracker-blocking-test
 DOMAIN-SUFFIX,ads.microsoft.com
@@ -22,7 +26,8 @@ DOMAIN-SUFFIX,tr.line.me
 DOMAIN-SUFFIX,d.line-scdn.net
 DOMAIN-SUFFIX,js-cdn.dynatrace.com
 DOMAIN-SUFFIX,ads.roku.com
-DOMAIN-WILDCARD,*device-metrics-us*.amazon.com
 DOMAIN-SUFFIX,mads-eu.amazon.com
 DOMAIN-SUFFIX,connect.facebook.net
 DOMAIN-SUFFIX,ngfts.lge.com
+DOMAIN-SUFFIX,cdn.segment.com
+DOMAIN-WILDCARD,*device-metrics-us*.amazon.com
