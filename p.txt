@@ -1,0 +1,141 @@
+# 117 - Taipei_261205
+
+# === BASE START ===
+# 2 - p
+DOMAIN-SUFFIX,amiami.com
+DOMAIN-SUFFIX,nocturne.ltd
+# ===  BASE END  ===
+
+# 22 - game @
+DOMAIN-SUFFIX,zi0.cc
+DOMAIN-SUFFIX,kungal.com
+DOMAIN-SUFFIX,wen-ware.com
+DOMAIN-SUFFIX,nariyume.com
+DOMAIN-SUFFIX,ndemiccreations.com
+# > Minecraft
+DOMAIN-SUFFIX,mojang.com
+DOMAIN-SUFFIX,minecraft.net
+DOMAIN-SUFFIX,minecraftservices.com
+# >> launcher
+DOMAIN-SUFFIX,prismlauncher.org
+DOMAIN-SUFFIX,fjordlauncher.org
+# >> mod & java
+DOMAIN-SUFFIX,minecraftforge.net
+DOMAIN-SUFFIX,neoforged.net
+DOMAIN-SUFFIX,fabricmc.net
+DOMAIN-SUFFIX,quiltmc.org
+DOMAIN-SUFFIX,liteloader.com
+DOMAIN-SUFFIX,optifine.net
+DOMAIN-SUFFIX,modrinth.com
+DOMAIN-SUFFIX,forgecdn.net
+DOMAIN-SUFFIX,curseforge.com
+DOMAIN-SUFFIX,adoptium.net
+DOMAIN-SUFFIX,azul.com
+# >> servers
+DOMAIN-SUFFIX,cubecraft.net
+
+# 6 - nsfw @
+DOMAIN-SUFFIX,8se.me
+DOMAIN-SUFFIX,xsnvshen.com
+DOMAIN-KEYWORD,asmrgay
+# > ASMR.ONE
+DOMAIN-SUFFIX,asmr.one
+DOMAIN-SUFFIX,kiko-play-niptan.one
+DOMAIN-WILDCARD,api.asmr-?00.com
+
+# 5 - tool @
+DOMAIN-SUFFIX,ippure.com
+DOMAIN-SUFFIX,ipcheck.ing
+DOMAIN-SUFFIX,ascii2d.net
+DOMAIN-SUFFIX,saucenao.com
+DOMAIN-SUFFIX,digitalplat.org
+
+# 9 - PROTONMAIL @ MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,pm.me
+DOMAIN-SUFFIX,proton.me
+DOMAIN-SUFFIX,protonmail.ch
+DOMAIN-SUFFIX,protonmail.com
+DOMAIN-SUFFIX,protonstatus.com
+DOMAIN-SUFFIX,protontech.ch
+DOMAIN-SUFFIX,protonvpn.ch
+DOMAIN-SUFFIX,protonvpn.com
+DOMAIN-SUFFIX,protonweb.com
+
+# 12 - TELEGRAMCIDR @ Loyalsoldier/clash-rules
+IP-CIDR,91.105.192.0/23,no-resolve
+IP-CIDR,91.108.4.0/22,no-resolve
+IP-CIDR,91.108.8.0/21,no-resolve
+IP-CIDR,91.108.16.0/21,no-resolve
+IP-CIDR,91.108.56.0/22,no-resolve
+IP-CIDR,95.161.64.0/20,no-resolve
+IP-CIDR,149.154.160.0/20,no-resolve
+IP-CIDR,185.76.151.0/24,no-resolve
+IP-CIDR,2001:67c:4e8::/48,no-resolve
+IP-CIDR,2001:b28:f23c::/47,no-resolve
+IP-CIDR,2001:b28:f23f::/48,no-resolve
+IP-CIDR,2a0a:f280::/32,no-resolve
+
+# 5 - JP # for sub-rules
+DOMAIN-SUFFIX,dlsite.com
+DOMAIN-SUFFIX,dlsite.jp
+DOMAIN-SUFFIX,fanza.jp
+DOMAIN-SUFFIX,dmm.com
+DOMAIN-SUFFIX,dmm.co.jp
+
+# 56 - NO # for sub-rules
+DOMAIN-SUFFIX,hanime1.me
+DOMAIN-SUFFIX,8se.me
+DOMAIN-SUFFIX,xchina.io
+DOMAIN-SUFFIX,xchina.co
+DOMAIN-SUFFIX,18comic-god.cc
+DOMAIN-SUFFIX,18comic-god.club
+DOMAIN-SUFFIX,18comic-god.xyz
+DOMAIN-SUFFIX,18comic.cc
+DOMAIN-SUFFIX,18comic.company
+DOMAIN-SUFFIX,18comic.ink
+DOMAIN-SUFFIX,18comic.org
+DOMAIN-SUFFIX,18comic.vip
+DOMAIN-SUFFIX,asjmapihost.cc
+DOMAIN-SUFFIX,cdnblackmyth.club
+DOMAIN-SUFFIX,cdnmhws.cc
+DOMAIN-SUFFIX,cdnmhwscc.vip
+DOMAIN-SUFFIX,cdnuc.vip
+DOMAIN-SUFFIX,cdnxxx-proxy.co
+DOMAIN-SUFFIX,cdnxxx-proxy.xyz
+DOMAIN-SUFFIX,jm-comic2.cc
+DOMAIN-SUFFIX,jm18c-bbm.cc
+DOMAIN-SUFFIX,jm18c-bbm.net
+DOMAIN-SUFFIX,jm18c-uoi.net
+DOMAIN-SUFFIX,jm365.work
+DOMAIN-SUFFIX,jm365.xyz
+DOMAIN-SUFFIX,jmapibranch1.cc
+DOMAIN-SUFFIX,jmapibranch2.cc
+DOMAIN-SUFFIX,jmapibranch3.cc
+DOMAIN-SUFFIX,jmapinode.biz
+DOMAIN-SUFFIX,jmapinode.vip
+DOMAIN-SUFFIX,jmapinode.xyz
+DOMAIN-SUFFIX,jmapinode1.top
+DOMAIN-SUFFIX,jmapinode2.top
+DOMAIN-SUFFIX,jmapinode3.top
+DOMAIN-SUFFIX,jmapinodeudzn.net
+DOMAIN-SUFFIX,jmapinodeudzn.xyz
+DOMAIN-SUFFIX,jmapiproxy1.cc
+DOMAIN-SUFFIX,jmapiproxy1.monster
+DOMAIN-SUFFIX,jmapiproxy2.cc
+DOMAIN-SUFFIX,jmapiproxy3.cc
+DOMAIN-SUFFIX,jmapiproxy4.cc
+DOMAIN-SUFFIX,jmapiproxyxxx.vip
+DOMAIN-SUFFIX,jmcomic.group
+DOMAIN-SUFFIX,jmcomic.ltd
+DOMAIN-SUFFIX,jmcomic.me
+DOMAIN-SUFFIX,jmcomic.mobi
+DOMAIN-SUFFIX,jmcomic.moe
+DOMAIN-SUFFIX,jmcomic.rocks
+DOMAIN-SUFFIX,jmcomic-fb.vip
+DOMAIN-SUFFIX,jmcomic-zzz.one
+DOMAIN-SUFFIX,jmcomic-zzz.org
+DOMAIN-SUFFIX,jmcomic1.city
+DOMAIN-SUFFIX,jmcomic1.me
+DOMAIN-SUFFIX,jmcomic1.mobi
+DOMAIN-SUFFIX,jmcomic1.rocks
+DOMAIN-SUFFIX,jmcomic2.moe
