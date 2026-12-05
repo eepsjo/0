@@ -19,6 +19,8 @@ SOURCES_MAP = {
         {"name": "tool @", "url": "https://raw.githubusercontent.com/eepsjo/0/refs/heads/0/oth/p/tool"},
         {"name": "PROTONMAIL @ MetaCubeX/meta-rules-dat", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/protonmail.list"},
         {"name": "TELEGRAMCIDR @ Loyalsoldier/clash-rules", "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/refs/heads/release/telegramcidr.txt"},
+        {"name": "JP # for sub-rules", "url": "https://raw.githubusercontent.com/eepsjo/0/refs/heads/release/jp.txt"},
+        {"name": "NO # for sub-rules", "url": "https://raw.githubusercontent.com/eepsjo/0/refs/heads/release/no.txt"},
     ],
     "r": [
         {"name": "ad @", "url": "https://raw.githubusercontent.com/eepsjo/0/refs/heads/0/oth/r/ad"},
