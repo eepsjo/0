@@ -1,10 +1,11 @@
 # === BASE START ===
-# 4 - no
+# 5 - no
 # Websites with source-IP geo-restrictions
 # blocking specific regions due to local regulations.
-# Blocked countries vary by site
-# e.g., 18comic: JP/MY/KR; 8se: JP/KR; hanime1: JP.
+# Blocked countries vary by site:
+# 18comic: JP/MY/KR; 8se: JP/KR; hanime1: JP.
 DOMAIN-SUFFIX,hanime1.me
+DOMAIN-SUFFIX,hanimeone.me
 DOMAIN-SUFFIX,8se.me
 DOMAIN-SUFFIX,xchina.io
 DOMAIN-SUFFIX,xchina.co
