@@ -28,8 +28,8 @@ SOURCES_MAP = {
         {"name": "fuck @", "url": "https://raw.githubusercontent.com/eepsjo/0/refs/heads/0/oth/r/fuck"},
         {"name": "gdid @", "url": "https://raw.githubusercontent.com/eepsjo/0/refs/heads/0/oth/r/gdid"},
         {"name": "stun @", "url": "https://raw.githubusercontent.com/eepsjo/0/refs/heads/0/oth/r/stun"},
-        {"name": "PCDN @ privacy-protection-tools/anti-AD", "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/refs/heads/master/discretion/pcdn.txt"},
-        {"name": "DNS @ privacy-protection-tools/anti-AD", "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/refs/heads/master/discretion/dns.txt"},
+        # {"name": "PCDN @ privacy-protection-tools/anti-AD", "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/refs/heads/master/discretion/pcdn.txt"},
+        # {"name": "DNS @ privacy-protection-tools/anti-AD", "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/refs/heads/master/discretion/dns.txt"},
     ],
     "jp": [
         #
