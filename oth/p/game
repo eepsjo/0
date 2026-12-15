@@ -4,14 +4,14 @@ DOMAIN-SUFFIX,kungal.com
 DOMAIN-SUFFIX,wen-ware.com
 DOMAIN-SUFFIX,nariyume.com
 DOMAIN-SUFFIX,ndemiccreations.com
-# > Minecraft
+# > 17 - Minecraft
 DOMAIN-SUFFIX,mojang.com
 DOMAIN-SUFFIX,minecraft.net
 DOMAIN-SUFFIX,minecraftservices.com
-# >> launcher
+# >> 2 - launcher
 DOMAIN-SUFFIX,prismlauncher.org
 DOMAIN-SUFFIX,fjordlauncher.org
-# >> mod & java
+# >> 11 - mod & java
 DOMAIN-SUFFIX,minecraftforge.net
 DOMAIN-SUFFIX,neoforged.net
 DOMAIN-SUFFIX,fabricmc.net
@@ -23,5 +23,5 @@ DOMAIN-SUFFIX,forgecdn.net
 DOMAIN-SUFFIX,curseforge.com
 DOMAIN-SUFFIX,adoptium.net
 DOMAIN-SUFFIX,azul.com
-# >> servers
+# >> 1 - servers
 DOMAIN-SUFFIX,cubecraft.net
